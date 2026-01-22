@@ -1,0 +1,24 @@
+Description
+This dataset contains sensor readings with temperature values and their corresponding geographic positions. Each record provides a timestamp, temperature, and coordinates (latitude and longitude).
+
+Columns
+
+ts
+Recorded time of measurement in seconds since epoch
+Number
+
+t
+Temperature value recorded by the sensor
+Number
+
+lat
+Latitude of the measurement location
+Plain Text
+
+lng
+Longitude of the measurement location
+Plain Text
+
+Location
+Point representation combining latitude and longitude
+Point

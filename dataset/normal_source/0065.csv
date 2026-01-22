@@ -1,0 +1,10 @@
+KEY;VENDOR_TYPE;STATUS;BUSINESS_NAME;LOCATION;DESCRIPTION;GEO_LOCALAREA;Geom
+DT48;vendor_food;open;;East Side of 800 Beatty St - 6 Metres South of Robson St;Hot Dogs;Downtown;"{""type"": ""Point"", ""coordinates"": [-123.114069374134, 49.277427325294]}"
+EB04;vendor_food;open;;South Side of 1700 Beach Ave - East Side of Bidwell St;Hot Dogs;West End;"{""type"": ""Point"", ""coordinates"": [-123.142926123068, 49.28449251733]}"
+DT21;vendor_food;open;;South Side of 300 Davie St - 6 Metres East of Hamilton St;Hot Dogs;Downtown;"{""type"": ""Point"", ""coordinates"": [-123.122779848109, 49.2747502295582]}"
+OD05;vendor_food;open;;South Side of 1700 East Broadway - 37 Metres East of Commercial Dr;Hot Dogs;Kensington-Cedar Cottage;"{""type"": ""Point"", ""coordinates"": [-123.069072741187, 49.2622160476583]}"
+DT10;vendor_food;open;;Expo Boulevard - 20 Metres West of Abbott St;Hot Dogs;Downtown;"{""type"": ""Point"", ""coordinates"": [-123.108008079327, 49.2787930537543]}"
+DT61;vendor_food;open;Actual Oden;South Side of 900 W Hastings - 10 metres East of Burrard St;Japanese Cuisine;Downtown;"{""type"": ""Point"", ""coordinates"": [-123.116782, 49.286949]}"
+DT57;vendor_food;open;Arturo's Mexico To Go;North Side of 700 W Cordova St - 14 metres East of Howe St;Mexican Cuisine;Downtown;"{""type"": ""Point"", ""coordinates"": [-123.113567537336, 49.2865282200574]}"
+C18;vendor_food;open;Aussie Pie Guy;Authorised Parking Meter - 1000 W Pender St;Australian Pies;Downtown;"{""type"": ""Point"", ""coordinates"": [-123.118192426382, 49.2869519782249]}"
+DT40;vendor_food;open;Cazba Express;North Side of 700 Robson St - 50 Metres West of Granville St;Kebabs;Downtown;"{""type"": ""Point"", ""coordinates"": [-123.12034, 49.281785]}"

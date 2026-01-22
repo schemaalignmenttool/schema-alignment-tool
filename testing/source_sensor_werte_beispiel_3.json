@@ -1,0 +1,62 @@
+[
+  {
+    "timestamp": "1757503242",
+    "temp": 23.61,
+    "latitude": "53.797283",
+    "longitude": "6.197574"
+  },
+  {
+    "timestamp": "1757506842",
+    "temp": 57.25,
+    "latitude": "48.676095",
+    "longitude": "7.349918"
+  },
+  {
+    "timestamp": "1757510442",
+    "temp": 46.29,
+    "latitude": "52.338536",
+    "longitude": "14.010957"
+  },
+  {
+    "timestamp": "1757514042",
+    "temp": 32.0,
+    "latitude": "48.545115",
+    "longitude": "9.737891"
+  },
+  {
+    "timestamp": "1757517642",
+    "temp": 29.41,
+    "latitude": "49.105533",
+    "longitude": "12.740299"
+  },
+  {
+    "timestamp": "1757521242",
+    "temp": 92.15,
+    "latitude": "51.378695",
+    "longitude": "11.631376"
+  },
+  {
+    "timestamp": "1757524842",
+    "temp": 63.71,
+    "latitude": "51.743395",
+    "longitude": "11.320847"
+  },
+  {
+    "timestamp": "1757528442",
+    "temp": 56.36,
+    "latitude": "54.396452",
+    "longitude": "11.747861"
+  },
+  {
+    "timestamp": "1757532042",
+    "temp": 90.37,
+    "latitude": "52.054223",
+    "longitude": "14.616075"
+  },
+  {
+    "timestamp": "1757535642",
+    "temp": 34.9,
+    "latitude": "47.29262",
+    "longitude": "12.319224"
+  }
+]

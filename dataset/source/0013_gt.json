@@ -1,0 +1,26 @@
+[
+  {
+    "id": "819619",
+    "type": "environment_sensor",
+    "location": {
+      "lat": 47.547426,
+      "long": -122.314114
+    }
+  },
+  {
+    "id": "819620",
+    "type": "environment_sensor",
+    "location": {
+      "lat": 47.547426,
+      "long": -122.314114
+    }
+  },
+  {
+    "id": "819621",
+    "type": "environment_sensor",
+    "location": {
+      "lat": 47.547426,
+      "long": -122.314114
+    }
+  }
+]

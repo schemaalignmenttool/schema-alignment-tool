@@ -1,0 +1,74 @@
+[
+  {
+    "id": "3793",
+    "type": "kiosk",
+    "location": {
+      "lat": 30.29333,
+      "long": -97.74412
+    }
+  },
+  {
+    "id": "3291",
+    "type": "kiosk",
+    "location": {
+      "lat": 30.27193,
+      "long": -97.73854
+    }
+  },
+  {
+    "id": "4058",
+    "type": "kiosk",
+    "location": {
+      "lat": 30.26139,
+      "long": -97.77234
+    }
+  },
+  {
+    "id": "3797",
+    "type": "kiosk",
+    "location": {
+      "lat": 30.28354,
+      "long": -97.73953
+    }
+  },
+  {
+    "id": "2546",
+    "type": "kiosk",
+    "location": {
+      "lat": 30.27624,
+      "long": -97.74831
+    }
+  },
+  {
+    "id": "3838",
+    "type": "kiosk",
+    "location": {
+      "lat": 30.29068,
+      "long": -97.74292
+    }
+  },
+  {
+    "id": "2544",
+    "type": "kiosk",
+    "location": {
+      "lat": 30.25895,
+      "long": -97.71475
+    }
+  },
+  {
+    "id": "3390",
+    "type": "kiosk",
+    "location": {
+      "lat": 30.26754,
+      "long": -97.74154
+    }
+  },
+  {
+    "id": "1008",
+    "type": "kiosk",
+    "location": {
+      "lat": 30.26694,
+      "long": -97.74939
+    }
+  }
+]

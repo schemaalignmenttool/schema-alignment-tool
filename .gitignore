@@ -1,0 +1,6 @@
+__pycache__/
+frontend/node_modules/
+frontend/dist/
+frontend/package-lock.json
+*.pyc
+.env

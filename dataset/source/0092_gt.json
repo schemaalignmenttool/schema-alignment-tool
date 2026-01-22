@@ -1,0 +1,26 @@
+[
+  {
+    "id": "StandardNW5HJFO4R32LY",
+    "type": "bicycle",
+    "location": {
+      "lat": 36.150966,
+      "long": -86.852773
+    }
+  },
+  {
+    "id": "PoweredJ6OI7QJIK4NO2",
+    "type": "scooter",
+    "location": {
+      "lat": 36.150618,
+      "long": -86.811081
+    }
+  },
+  {
+    "id": "PoweredB3UHX7HW3FTQQ",
+    "type": "scooter",
+    "location": {
+      "lat": 36.144774,
+      "long": -86.808135
+    }
+  }
+]

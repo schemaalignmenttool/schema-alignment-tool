@@ -1,0 +1,82 @@
+[
+  {
+    "id": "46130210",
+    "type": "parking",
+    "location": {
+      "lat": 51.556818,
+      "long": -0.145491
+    }
+  },
+  {
+    "id": "46127570",
+    "type": "parking",
+    "location": {
+      "lat": 51.555174,
+      "long": -0.156042
+    }
+  },
+  {
+    "id": "46042862",
+    "type": "parking",
+    "location": {
+      "lat": 51.521287,
+      "long": -0.108779
+    }
+  },
+  {
+    "id": "46044878",
+    "type": "parking",
+    "location": {
+      "lat": 51.569177,
+      "long": -0.151395
+    }
+  },
+  {
+    "id": "46129447",
+    "type": "parking",
+    "location": {
+      "lat": 51.519772,
+      "long": -0.132233
+    }
+  },
+  {
+    "id": "46128434",
+    "type": "parking",
+    "location": {
+      "lat": 51.534835,
+      "long": -0.131746
+    }
+  },
+  {
+    "id": "46044826",
+    "type": "parking",
+    "location": {
+      "lat": 51.56326,
+      "long": -0.142285
+    }
+  },
+  {
+    "id": "46035159",
+    "type": "parking",
+    "location": {
+      "lat": 51.557553,
+      "long": -0.19376
+    }
+  },
+  {
+    "id": "46128644",
+    "type": "parking",
+    "location": {
+      "lat": 51.519547,
+      "long": -0.119313
+    }
+  },
+  {
+    "id": "46127549",
+    "type": "parking",
+    "location": {
+      "lat": 51.562569,
+      "long": -0.145413
+    }
+  }
+]

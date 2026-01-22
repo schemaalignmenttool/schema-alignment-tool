@@ -1,0 +1,58 @@
+[
+  {
+    "id": "A-004",
+    "type": "ticket_vending_machine",
+    "location": {
+      "lat": 36.78429224311567,
+      "long": -119.77936780309395
+    }
+  },
+  {
+    "id": "1238512",
+    "type": "food_vendor",
+    "location": {
+      "lat": 36.81985716862458,
+      "long": -119.82896197328773
+    }
+  },
+  {
+    "id": "821691",
+    "type": "environment_sensor",
+    "location": {
+      "lat": 36.82116599179705,
+      "long": -119.69571170282202
+    }
+  },
+  {
+    "id": "9432182-ME",
+    "type": "permit_record",
+    "location": {
+      "lat": 47.69180139,
+      "long": -122.34374234
+    }
+  },
+  {
+    "id": "StandardHWRHBAO5G31OC",
+    "type": "micromobility_vehicle",
+    "location": {
+      "lat": 38.5637110938851,
+      "long": -121.46309023242537
+    }
+  },
+  {
+    "id": "7e3c9a52d184f6b0c27f95e641ab08d3fe219b44",
+    "type": "municipal_tree",
+    "location": {
+      "lat": 38.6407147542399,
+      "long": -121.54136781967621
+    }
+  },
+  {
+    "id": "2797196",
+    "type": "water_quality_sample",
+    "location": {
+      "lat": 38.61308879961632,
+      "long": -121.28627901560877
+    }
+  }
+]

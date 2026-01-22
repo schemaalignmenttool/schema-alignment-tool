@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pytest
+pandas
+numpy
+scikit-learn
+scipy
+python-multipart
+openai
+jsonschema
+matplotlib

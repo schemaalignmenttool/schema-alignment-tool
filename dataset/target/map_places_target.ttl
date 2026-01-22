@@ -1,0 +1,55 @@
+@prefix plasma: <http://plasma.uni-wuppertal.de/schema#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcslam: <http://plasma.uni-wuppertal.de/vcslam#> .
+
+vcslam:map_displayable_object a plasma:map_object ;
+    rdfs:label "map displayable object" ;
+    plasma:definedBy vcslam:object_identifier ;
+    plasma:locatedAt vcslam:location ;
+    vcslam:id "et_8e20cfc1-7915-4fbf-a169-c8b7a3fb2933" ;
+    rdfs:comment "an object that can be displayed on a geographic map, identified by a stable unique ID, a categorical type, and a geographic position." .
+
+vcslam:object_identifier a plasma:identifier ;
+    rdfs:label "object identifier" ;
+    vcslam:id "et_d687e522-5f6f-4612-b497-b0e6c6559295" ;
+    vcslam:originalLabel "id" ;
+    rdfs:comment "unique identifier of the map-displayable object." .
+
+vcslam:object_type a plasma:object_type ;
+    rdfs:label "type" ;
+    vcslam:id "et_93eb5b7a-593d-400b-956d-81b24203ffad" ;
+    vcslam:originalLabel "type" ;
+    rdfs:comment "categorical type of the map-displayable object" .
+
+vcslam:location a plasma:location ;
+    rdfs:label "location" ;
+    plasma:definedBy vcslam:position ;
+    vcslam:id "et_d6efabca-a4b6-4ef3-998a-ad616456d22f" ;
+    vcslam:originalLabel "location" ;
+    rdfs:comment "geographic position represented as an object with numeric fields lat and long." .
+
+vcslam:latitude a plasma:latitude ;
+    rdfs:label "latitude" ;
+    plasma:definedBy vcslam:wgs84 ;
+    vcslam:id "et_ecf77ea4-fad7-4588-87f0-cd8341e609ed" ;
+    vcslam:originalLabel "lat" ;
+    rdfs:comment "the angular distance of a place north or south of the earth's equator, expressed in degrees and minutes." .
+
+vcslam:longitude a plasma:longitude ;
+    rdfs:label "longitude" ;
+    plasma:definedBy vcslam:wgs84 ;
+    vcslam:id "et_374b8387-0f1a-4635-a5a7-ce612fc7c1f7" ;
+    vcslam:originalLabel "long" ;
+    rdfs:comment "the position east or west of the prime meridian, expressed in degrees and minutes." .
+
+vcslam:position a plasma:geoposition ;
+    rdfs:label "position" ;
+    plasma:consistsOf vcslam:latitude,
+        vcslam:longitude ;
+    vcslam:id "et_675881f5-a4be-436a-9e8e-c2bf8282336c" ;
+    rdfs:comment "the location of a point on the surface of the Earth, expressed in terms of latitude and longitude (geocoordinates)." .
+
+vcslam:wgs84 a plasma:wgs84 ;
+    rdfs:label "WGS84" ;
+    vcslam:id "et_c2dc9b1a-6639-4ff9-a73e-3cbc355b44cc" ;
+    rdfs:comment "the World Geodetic System (WGS) standard used in cartography, geodesy, and satellite navigation including GPS." .

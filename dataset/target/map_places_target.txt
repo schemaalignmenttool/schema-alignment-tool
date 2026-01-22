@@ -1,0 +1,16 @@
+Description
+The dataset defines map-displayable objects with a stable unique ID, a clear categorical type, and a geographic position stored as a nested location object containing lat and long.
+
+Columns
+
+id
+Unique identifier of the object.
+String
+
+type
+Categorical type of the object.
+String
+
+location
+Geographic position represented as an object with numeric fields lat and long.
+Object

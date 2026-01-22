@@ -1,0 +1,62 @@
+@prefix ex: <http://example.org/schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:obs1
+  ex:timestamp "1757503400000"^^xsd:dateTime ;
+  ex:temperature_c "-6.0"^^xsd:decimal ;
+  ex:latitude "51.948522"^^xsd:decimal ;
+  ex:longitude "10.773732"^^xsd:decimal .
+
+ex:obs2
+  ex:timestamp "1757503700000"^^xsd:dateTime ;
+  ex:temperature_c "13.9"^^xsd:decimal ;
+  ex:latitude "54.506038"^^xsd:decimal ;
+  ex:longitude "12.533254"^^xsd:decimal .
+
+ex:obs3
+  ex:timestamp "1757504000000"^^xsd:dateTime ;
+  ex:temperature_c "5.0"^^xsd:decimal ;
+  ex:latitude "50.674223"^^xsd:decimal ;
+  ex:longitude "12.600543"^^xsd:decimal .
+
+ex:obs4
+  ex:timestamp "1757504300000"^^xsd:dateTime ;
+  ex:temperature_c "-1.8"^^xsd:decimal ;
+  ex:latitude "49.267695"^^xsd:decimal ;
+  ex:longitude "10.3501"^^xsd:decimal .
+
+ex:obs5
+  ex:timestamp "1757504600000"^^xsd:dateTime ;
+  ex:temperature_c "-7.9"^^xsd:decimal ;
+  ex:latitude "49.095338"^^xsd:decimal ;
+  ex:longitude "11.293899"^^xsd:decimal .
+
+ex:obs6
+  ex:timestamp "1757504900000"^^xsd:dateTime ;
+  ex:temperature_c "-3.9"^^xsd:decimal ;
+  ex:latitude "54.706617"^^xsd:decimal ;
+  ex:longitude "10.124277"^^xsd:decimal .
+
+ex:obs7
+  ex:timestamp "1757505200000"^^xsd:dateTime ;
+  ex:temperature_c "26.8"^^xsd:decimal ;
+  ex:latitude "52.695103"^^xsd:decimal ;
+  ex:longitude "6.238203"^^xsd:decimal .
+
+ex:obs8
+  ex:timestamp "1757505500000"^^xsd:dateTime ;
+  ex:temperature_c "23.7"^^xsd:decimal ;
+  ex:latitude "48.335508"^^xsd:decimal ;
+  ex:longitude "7.885767"^^xsd:decimal .
+
+ex:obs9
+  ex:timestamp "1757505800000"^^xsd:dateTime ;
+  ex:temperature_c "16.8"^^xsd:decimal ;
+  ex:latitude "53.67881"^^xsd:decimal ;
+  ex:longitude "6.010772"^^xsd:decimal .
+
+ex:obs10
+  ex:timestamp "1757506100000"^^xsd:dateTime ;
+  ex:temperature_c "33.2"^^xsd:decimal ;
+  ex:latitude "51.763717"^^xsd:decimal ;
+  ex:longitude "9.407602"^^xsd:decimal .

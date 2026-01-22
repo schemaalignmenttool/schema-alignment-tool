@@ -1,0 +1,74 @@
+[
+  {
+    "id": "DT48",
+    "type": "food_vendor",
+    "location": {
+      "lat": 49.277427325294,
+      "long": -123.114069374134
+    }
+  },
+  {
+    "id": "EB04",
+    "type": "food_vendor",
+    "location": {
+      "lat": 49.28449251733,
+      "long": -123.142926123068
+    }
+  },
+  {
+    "id": "DT21",
+    "type": "food_vendor",
+    "location": {
+      "lat": 49.2747502295582,
+      "long": -123.122779848109
+    }
+  },
+  {
+    "id": "OD05",
+    "type": "food_vendor",
+    "location": {
+      "lat": 49.2622160476583,
+      "long": -123.069072741187
+    }
+  },
+  {
+    "id": "DT10",
+    "type": "food_vendor",
+    "location": {
+      "lat": 49.2787930537543,
+      "long": -123.108008079327
+    }
+  },
+  {
+    "id": "DT61",
+    "type": "food_vendor",
+    "location": {
+      "lat": 49.286949,
+      "long": -123.116782
+    }
+  },
+  {
+    "id": "DT57",
+    "type": "food_vendor",
+    "location": {
+      "lat": 49.2865282200574,
+      "long": -123.113567537336
+    }
+  },
+  {
+    "id": "C18",
+    "type": "food_vendor",
+    "location": {
+      "lat": 49.2869519782249,
+      "long": -123.118192426382
+    }
+  },
+  {
+    "id": "DT40",
+    "type": "food_vendor",
+    "location": {
+      "lat": 49.281785,
+      "long": -123.12034
+    }
+  }
+]
